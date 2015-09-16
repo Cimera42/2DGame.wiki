@@ -6,3 +6,4 @@ Main Points:
 - Shooter based
 - 2D
 - Multiple playable characters
+- Destructible bases at each end (main goal of match)
